@@ -64,4 +64,4 @@ Sports Consumption Analysis
 
 ---
 
-**Author** · Hyolee Doh
+**Author** · DOH, HYOLEE
